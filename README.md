@@ -1,5 +1,14 @@
 # Hotel_Booking_Analysis
 
+
+
+Dashboard:<img width="1308" height="737" alt="Screenshot 2025-12-08 192823" src="https://github.com/user-attachments/assets/1758889b-db28-41a2-8861-13f5fdaefe5c" />
+
+<img width="1303" height="734" alt="Screenshot 2025-12-08 192842" src="https://github.com/user-attachments/assets/4e8f0c01-f54d-4b0d-a01a-a5f33a4a83ef" />
+
+<img width="1323" height="736" alt="Screenshot 2025-12-08 192855" src="https://github.com/user-attachments/assets/385d35c8-7a91-4c6f-bc81-c5048828d5e6" />
+
+
 Scenario:
 ABC Hotels, a prominent hospitality chain with locations in multiple cities, seeks to deepen its understanding of operational performance and customer behaviors. The leadership aims to analyze booking trends, occupancy rates, revenue patterns, and customer preferences. This initiative is driven by the goal to refine operational efficiency and elevate the guest experience. To support this effort, ABC Hotels has aggregated comprehensive datasets from their reservation system, encompassing details on reservations, room categories, and associated revenue. This data-driven approach is intended to inform strategic decisions and foster a culture of continuous improvement within the organization.
 
