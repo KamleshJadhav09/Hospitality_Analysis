@@ -1,6 +1,5 @@
 # Hotel_Booking_Analysis
-WhatsApp Image 2024-04-03 at 12 22 05 PM
-WhatsApp Image 2024-04-03 at 12 22 36 PM
+
 Scenario:
 ABC Hotels, a prominent hospitality chain with locations in multiple cities, seeks to deepen its understanding of operational performance and customer behaviors. The leadership aims to analyze booking trends, occupancy rates, revenue patterns, and customer preferences. This initiative is driven by the goal to refine operational efficiency and elevate the guest experience. To support this effort, ABC Hotels has aggregated comprehensive datasets from their reservation system, encompassing details on reservations, room categories, and associated revenue. This data-driven approach is intended to inform strategic decisions and foster a culture of continuous improvement within the organization.
 
@@ -14,7 +13,6 @@ Data Sources:
 Hotel Booking Database: Comprises detailed records of guest bookings, encompassing reservation dates, room categories, durations of stays, and pertinent customer information.
 Revenue Data: Provides comprehensive insights into revenue streams generated from room bookings, facilitating thorough analysis of financial performance and profitability.
 Customer Feedback Surveys: Collates feedback directly from guests, offering valuable insights into their experiences, satisfaction levels, and actionable suggestions for enhancing service quality.
-WhatsApp Image 2024-04-04 at 1 58 06 AM
 
 Challenges:
 The dataset exhibited a significant presence of duplicate entries, necessitating meticulous cleansing to ensure accuracy in analysis.
